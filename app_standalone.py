@@ -2,6 +2,7 @@
 Excel Formula Auditor — เว็บตรวจสอบความถูกต้องของการคำนวณในไฟล์ Excel
 รันด้วย:  streamlit run app.py
 """
+from __future__ import annotations
 
 import io
 from datetime import datetime
@@ -34,7 +35,6 @@ openpyxl อ่านไฟล์ได้ 2 แบบ
   F. SHEET_PAIR_DIFF    ชีตคู่ (เช่น (OL) กับ (BG)) มีโครงสร้างสูตรต่างกัน
 """
 
-from __future__ import annotations
 
 import math
 import re
